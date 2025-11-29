@@ -1,0 +1,71 @@
+name: note
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  get: ^4.7.2
+  # get_storage: ^2.1.1
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  flutter_quill: ^11.5.0
+  persian_datetime_picker: ^3.2.0
+  flutter_quill_extensions: ^11.0.0
+  # flutter_html: ^3.0.0
+  # flutter_markdown: ^0.7.7+1
+  # html_editor_enhanced: ^2.7.1
+  # flutter_launcher_icons حذف شد و به dev_dependencies منتقل شد.
+  # share_plus: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # ⬅️ پکیج به اینجا منتقل شد
+  flutter_launcher_icons: ^0.14.4 
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # ⬅️ فعال‌سازی پوشه assets برای دسترسی به آیکون
+  assets:
+    - assets/
+    - assets/Note-taking.png 
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section.
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+
+# ⬅️ تنظیمات آیکون در سطح ریشه (هم‌سطح با dependencies)
+flutter_launcher_icons:
+  android: "launcher_icon" 
+  ios: true 
+  image_path: "assets/Note-taking.png"
